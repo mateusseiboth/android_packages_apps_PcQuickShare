@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PcQuickShare runs in the people's users only, never in the headless system user (user 0, the
+     login screen): two users cannot be visible on the network as the same computer. -->
+<config>
+    <install-in-user-type package="org.lineageos.pcquickshare">
+        <install-in user-type="FULL" />
+    </install-in-user-type>
+</config>

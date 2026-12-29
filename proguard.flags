@@ -1,0 +1,4 @@
+# The protobuf lite runtime reads the generated messages' fields by name.
+-keep class * extends com.google.protobuf.GeneratedMessageLite { *; }
+# libukey2_jni binds these classes' native methods by name and builds their exceptions by name.
+-keep class com.google.security.cryptauth.lib.securegcm.ukey2.** { *; }

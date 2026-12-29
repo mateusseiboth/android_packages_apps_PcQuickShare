@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quick Share</string>
+
+    <!-- Notification channels -->
+    <string name="channel_incoming">Incoming shares</string>
+    <string name="channel_transfers">Transfers</string>
+    <string name="channel_visibility">Visibility</string>
+
+    <!-- Main window -->
+    <string name="device_name">This computer appears as %1$s</string>
+    <string name="visibility_title">Who can share with you</string>
+    <string name="visibility_off">No one</string>
+    <string name="visibility_everyone">Everyone nearby for 10 minutes</string>
+    <string name="visible_until">Visible to everyone nearby until %1$s</string>
+    <string name="tile_until">Until %1$s</string>
+    <string name="send_files">Send files</string>
+    <string name="use_google_quick_share">Quick Share from Google Play services is on this computer. Use it from the share menu or Settings.</string>
+
+    <!-- Sending -->
+    <string name="looking_for_devices">Looking for nearby devices. On the other device, make sure Quick Share is visible and on the same Wi-Fi network.</string>
+    <string name="nothing_to_send">Nothing to send</string>
+    <string name="connecting_to">Connecting to %1$s</string>
+    <string name="waiting_for">Waiting for %1$s to accept</string>
+    <string name="waiting_with_pin">Waiting for %1$s to accept. PIN %2$s</string>
+    <string name="sending_to">Sending to %1$s</string>
+    <string name="sent_to">Sent to %1$s</string>
+    <string name="send_failed">Couldn\'t send to %1$s</string>
+    <string name="send_failed_reason">Couldn\'t send to %1$s. %2$s</string>
+
+    <!-- Receiving -->
+    <string name="incoming_title">%1$s wants to share</string>
+    <string name="incoming_text">%1$s. PIN %2$s</string>
+    <string name="text">Text</string>
+    <string name="pin">PIN %1$s</string>
+    <string name="receiving_from">Receiving from %1$s</string>
+    <string name="received_from">Received from %1$s</string>
+    <string name="receive_failed">Couldn\'t receive from %1$s</string>
+    <string name="link_received">A link arrived. Tap Open to see it.</string>
+    <string name="text_copied">Text copied to the clipboard</string>
+    <plurals name="files">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <plurals name="files_saved">
+        <item quantity="one">%d file saved in Downloads</item>
+        <item quantity="other">%d files saved in Downloads</item>
+    </plurals>
+
+    <!-- Why a transfer stopped -->
+    <string name="failure_rejected">The other person declined.</string>
+    <string name="failure_space">Not enough storage.</string>
+    <string name="failure_unsupported">This kind of content can\'t be shared here.</string>
+    <string name="failure_timeout">No answer in time. Try again.</string>
+    <string name="failure_cancelled">The transfer was cancelled.</string>
+    <string name="failure_connection">The connection was lost. Keep both devices on the same network and try again.</string>
+
+    <!-- Buttons -->
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="open">Open</string>
+    <string name="turn_off">Turn off</string>
+    <string name="transfers_running">Sharing with a nearby device</string>
+</resources>

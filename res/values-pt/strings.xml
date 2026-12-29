@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quick Share</string>
+
+    <string name="channel_incoming">Compartilhamentos recebidos</string>
+    <string name="channel_transfers">Transferências</string>
+    <string name="channel_visibility">Visibilidade</string>
+
+    <string name="device_name">Este computador aparece como %1$s</string>
+    <string name="visibility_title">Quem pode compartilhar com você</string>
+    <string name="visibility_off">Ninguém</string>
+    <string name="visibility_everyone">Todos por perto durante 10 minutos</string>
+    <string name="visible_until">Visível para todos por perto até %1$s</string>
+    <string name="tile_until">Até %1$s</string>
+    <string name="send_files">Enviar arquivos</string>
+    <string name="use_google_quick_share">O Quick Share dos serviços do Google Play está neste computador. Use-o pelo menu de compartilhar ou pelas Configurações.</string>
+
+    <string name="looking_for_devices">Procurando dispositivos por perto. No outro dispositivo, deixe o Quick Share visível e na mesma rede Wi-Fi.</string>
+    <string name="nothing_to_send">Nada para enviar</string>
+    <string name="connecting_to">Conectando a %1$s</string>
+    <string name="waiting_for">Aguardando %1$s aceitar</string>
+    <string name="waiting_with_pin">Aguardando %1$s aceitar. PIN %2$s</string>
+    <string name="sending_to">Enviando para %1$s</string>
+    <string name="sent_to">Enviado para %1$s</string>
+    <string name="send_failed">Não foi possível enviar para %1$s</string>
+    <string name="send_failed_reason">Não foi possível enviar para %1$s. %2$s</string>
+
+    <string name="incoming_title">%1$s quer compartilhar</string>
+    <string name="incoming_text">%1$s. PIN %2$s</string>
+    <string name="text">Texto</string>
+    <string name="pin">PIN %1$s</string>
+    <string name="receiving_from">Recebendo de %1$s</string>
+    <string name="received_from">Recebido de %1$s</string>
+    <string name="receive_failed">Não foi possível receber de %1$s</string>
+    <string name="link_received">Chegou um link. Toque em Abrir para ver.</string>
+    <string name="text_copied">Texto copiado para a área de transferência</string>
+    <plurals name="files">
+        <item quantity="one">%d arquivo</item>
+        <item quantity="other">%d arquivos</item>
+    </plurals>
+    <plurals name="files_saved">
+        <item quantity="one">%d arquivo salvo em Downloads</item>
+        <item quantity="other">%d arquivos salvos em Downloads</item>
+    </plurals>
+
+    <string name="failure_rejected">A outra pessoa recusou.</string>
+    <string name="failure_space">Sem espaço de armazenamento.</string>
+    <string name="failure_unsupported">Este tipo de conteúdo não pode ser compartilhado aqui.</string>
+    <string name="failure_timeout">Sem resposta a tempo. Tente de novo.</string>
+    <string name="failure_cancelled">A transferência foi cancelada.</string>
+    <string name="failure_connection">A conexão caiu. Mantenha os dois dispositivos na mesma rede e tente de novo.</string>
+
+    <string name="accept">Aceitar</string>
+    <string name="decline">Recusar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Fechar</string>
+    <string name="open">Abrir</string>
+    <string name="turn_off">Desativar</string>
+    <string name="transfers_running">Compartilhando com um dispositivo por perto</string>
+</resources>

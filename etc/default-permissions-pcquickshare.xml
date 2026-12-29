@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Runtime permissions PcQuickShare holds from the start: its notifications, the local network and
+     the Bluetooth advertisement that makes phones show up while sending. Nothing listens until the
+     person makes this computer visible. -->
+<exceptions>
+    <exception package="org.lineageos.pcquickshare">
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
+        <permission name="android.permission.ACCESS_LOCAL_NETWORK" fixed="false" />
+        <permission name="android.permission.BLUETOOTH_ADVERTISE" fixed="false" />
+        <permission name="android.permission.BLUETOOTH_CONNECT" fixed="false" />
+    </exception>
+</exceptions>

@@ -1,0 +1,62 @@
+// PcQuickShare: Quick Share (Nearby Share) for the microG edition. Sends and receives files, links
+// and text with Android phones and other Quick Share devices over the local network. Off until the
+// person makes this computer visible; the Google apps edition hides it (Google's Quick Share is in
+// Google Play services there).
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "PcQuickShare",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    static_libs: [
+        "androidx.core_core",
+        "androidx.activity_activity",
+        "androidx.activity_activity-compose",
+        "androidx.lifecycle_lifecycle-runtime-compose",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.foundation_foundation-layout",
+        "androidx.compose.material3_material3",
+        "androidx.compose.material_material-icons-core",
+        "kotlinx_coroutines_android",
+        // Google's Nearby Connections and Nearby Share frames (external/nearby, fork of google/nearby).
+        "nearby-quickshare-protos-lite",
+        // UKEY2 and the encrypted channel: AOSP's beto-rust through its Java wrapper. The native
+        // half, libukey2_jni.so, is the one system_server already ships in /system/lib64.
+        "ukey2_jni",
+    ],
+    required: [
+        "libukey2_jni_shared",
+        "default-permissions-pcquickshare.xml",
+        "preinstalled-packages-pcquickshare.xml",
+    ],
+    optimize: {
+        optimize: true,
+        shrink_resources: true,
+        proguard_flags_files: ["proguard.flags"],
+    },
+}
+
+// Notifications, the local network and the Bluetooth advertisement that wakes phones are allowed
+// from the first start.
+prebuilt_etc {
+    name: "default-permissions-pcquickshare.xml",
+    src: "etc/default-permissions-pcquickshare.xml",
+    sub_dir: "default-permissions",
+    system_ext_specific: true,
+}
+
+// Only the people's users get the app: never the headless system user (the login screen).
+prebuilt_etc {
+    name: "preinstalled-packages-pcquickshare.xml",
+    src: "etc/preinstalled-packages-pcquickshare.xml",
+    sub_dir: "sysconfig",
+    system_ext_specific: true,
+}
