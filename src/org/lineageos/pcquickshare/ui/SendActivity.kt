@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -40,6 +41,7 @@ import org.lineageos.pcquickshare.transfer.TransferState
 import org.lineageos.pcquickshare.transport.BleWake
 import org.lineageos.pcquickshare.transport.LanBrowser
 import org.lineageos.pcquickshare.transport.NearbyDevice
+import org.lineageos.pcui.scroll.desktopScroll
 
 /**
  * "Quick Share" in the share menu: looks for nearby devices while it is open (mDNS, plus the
@@ -119,7 +121,8 @@ class SendActivity : ComponentActivity() {
     @Composable
     private fun DeviceList() {
         Text(stringResource(R.string.looking_for_devices), style = MaterialTheme.typography.bodyMedium)
-        LazyColumn {
+        val deviceList = rememberLazyListState()
+        LazyColumn(Modifier.desktopScroll(deviceList), state = deviceList) {
             items(devices.values.sortedBy { it.name }, key = { it.endpointId }) { device ->
                 Text(
                     device.name,
