@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">المشاركة السريعة</string>
+
+    <!-- Notification channels -->
+    <string name="channel_incoming">المشاركات الواردة</string>
+    <string name="channel_transfers">عمليات النقل</string>
+    <string name="channel_visibility">الرؤية</string>
+
+    <!-- Main window -->
+    <string name="device_name">يظهر هذا الحاسوب باسم %1$s</string>
+    <string name="visibility_title">من يمكنه المشاركة معك</string>
+    <string name="visibility_off">لا أحد</string>
+    <string name="visibility_everyone">الجميع في الجوار لمدة 10 دقائق</string>
+    <string name="visible_until">مرئي للجميع في الجوار حتى %1$s</string>
+    <string name="tile_until">حتى %1$s</string>
+    <string name="send_files">إرسال الملفات</string>
+    <string name="use_google_quick_share">تتوفر المشاركة السريعة من خدمات Google Play على هذا الحاسوب. استخدمها من قائمة المشاركة أو الإعدادات.</string>
+
+    <!-- Sending -->
+    <string name="looking_for_devices">جارٍ البحث عن الأجهزة القريبة. تأكد على الجهاز الآخر من أن المشاركة السريعة مرئية وعلى شبكة Wi-Fi نفسها.</string>
+    <string name="nothing_to_send">لا يوجد ما يُرسل</string>
+    <string name="connecting_to">جارٍ الاتصال بـ %1$s</string>
+    <string name="waiting_for">في انتظار موافقة %1$s</string>
+    <string name="waiting_with_pin">في انتظار موافقة %1$s. رمز PIN: %2$s</string>
+    <string name="sending_to">جارٍ الإرسال إلى %1$s</string>
+    <string name="sent_to">تم الإرسال إلى %1$s</string>
+    <string name="send_failed">تعذّر الإرسال إلى %1$s</string>
+    <string name="send_failed_reason">تعذّر الإرسال إلى %1$s. %2$s</string>
+
+    <!-- Receiving -->
+    <string name="incoming_title">يريد %1$s المشاركة</string>
+    <string name="incoming_text">%1$s. رمز PIN: %2$s</string>
+    <string name="text">نص</string>
+    <string name="pin">رمز PIN: %1$s</string>
+    <string name="receiving_from">جارٍ الاستلام من %1$s</string>
+    <string name="received_from">تم الاستلام من %1$s</string>
+    <string name="receive_failed">تعذّر الاستلام من %1$s</string>
+    <string name="link_received">وصل رابط. انقر على فتح لعرضه.</string>
+    <string name="text_copied">تم نسخ النص إلى الحافظة</string>
+    <plurals name="files">
+        <item quantity="one">%d ملف</item>
+        <item quantity="other">%d ملفات</item>
+    </plurals>
+    <plurals name="files_saved">
+        <item quantity="one">تم حفظ %d ملف في التنزيلات</item>
+        <item quantity="other">تم حفظ %d ملفات في التنزيلات</item>
+    </plurals>
+
+    <!-- Why a transfer stopped -->
+    <string name="failure_rejected">رفض الشخص الآخر.</string>
+    <string name="failure_space">مساحة التخزين غير كافية.</string>
+    <string name="failure_unsupported">لا يمكن مشاركة هذا النوع من المحتوى هنا.</string>
+    <string name="failure_timeout">لا يوجد رد في الوقت المحدد. حاول مرة أخرى.</string>
+    <string name="failure_cancelled">تم إلغاء النقل.</string>
+    <string name="failure_connection">فُقد الاتصال. أبقِ كلا الجهازين على الشبكة نفسها وحاول مرة أخرى.</string>
+
+    <!-- Buttons -->
+    <string name="accept">قبول</string>
+    <string name="decline">رفض</string>
+    <string name="cancel">إلغاء</string>
+    <string name="close">إغلاق</string>
+    <string name="open">فتح</string>
+    <string name="turn_off">إيقاف التشغيل</string>
+    <string name="transfers_running">جارٍ المشاركة مع جهاز قريب</string>
+</resources>
